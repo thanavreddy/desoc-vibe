@@ -1,0 +1,8 @@
+{
+  "users": [
+    { "id": 1, "email": "alice@example.com", "name": "Alice", "role": "user", "tokenBalance": 100, "creatorCoin": null }
+  ],
+  "posts": [
+    { "id": 1, "authorId": 1, "content": "Hello SocioChain!", "likes": 3 }
+  ]
+}
